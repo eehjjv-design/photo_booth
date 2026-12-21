@@ -1,0 +1,19 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  display: block;
+}
+
+button {
+  width : 150px ; 
+  height : 50px ; 
+  font-size : 18px ;
+  color : #fefcf6 ;
+  background-color : #3b8132 ;
+}
+
+button:hover{
+  background-color : #d21414 ; 
+}
